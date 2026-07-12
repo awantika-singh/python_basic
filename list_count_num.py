@@ -18,5 +18,5 @@ for num in numbers:
         counts[num] = 1
 
 print(counts)
-# Output: {1: 2, 2: 3, 3: 1, 4: 2, 5: 1}
+print(Sorted List is sort())
 
